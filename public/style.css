@@ -1,0 +1,83 @@
+/* Custom Aesthetics for the App */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0f1115; /* Modern deep dark background */
+}
+
+/* Glassmorphism Card Style */
+.card {
+    background: rgba(33, 37, 41, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important;
+}
+
+/* Custom Textbox */
+.form-control, .form-select {
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #e9ecef;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+    color: #fff;
+}
+
+/* Scrollbar styling for list */
+.group-list {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.group-list::-webkit-scrollbar {
+    width: 6px;
+}
+.group-list::-webkit-scrollbar-track {
+    background: transparent;
+}
+.group-list::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+/* Button micro-interactions */
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.4);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+/* Status Badges animation */
+.badge-spin {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.05); opacity: 0.8; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-color: #e9ecef;
+}
